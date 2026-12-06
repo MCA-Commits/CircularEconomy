@@ -53,7 +53,7 @@ React.js, and Node.js.
 
 ### 4. Buy, Sell and Payment
 
-- Allow users to buy used products.
+- llow users to buy used products.
 - Allow users to sell unwanted products.
 - Display product prices and details.
 - Add products to a shopping cart.

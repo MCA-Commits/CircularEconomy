@@ -15,81 +15,83 @@ React.js, and Node.js.
 
 ## Objectives
 
--   Encourage the reuse of used products.
--   Reduce unnecessary product waste.
--   Provide an affordable marketplace for second-hand products.
--   Connect buyers and sellers.
--   Promote sustainable living.
+- Encourage the reuse of used products.
+- Reduce unnecessary product waste.
+- Provide an affordable marketplace for second-hand products.
+- Connect buyers and sellers.
+- Promote sustainable living.
 
 ## Main Modules
 
 ### 1. Home Page
 
--   Display the project introduction.
--   Show available products.
--   Display product categories.
--   Provide a product search option.
--   Show Buy and Sell options.
--   Provide links to Login and Registration.
+- Display the project introduction.
+- Show available products.
+- Display product categories.
+- Provide a product search option.
+- Show Buy and Sell options.
+- Provide links to Login and Registration.
 
 ### 2. Login and Registration
 
--   Allow new users to create accounts.
--   Allow existing users to log in.
--   Store user details.
--   Provide user profile management.
--   Allow users to log out.
+- Allow new users to create accounts.
+- Allow existing users to log in.
+- Store user details.
+- Provide user profile management.
+- Allow users to log out.
 
 ### 3. Product Listing
 
--   Allow users to add new products.
--   Upload product images.
--   Enter product name and description.
--   Select a product category.
--   Enter the product price.
--   Select the product condition.
--   Allow users to edit and delete their own listings.
--   Provide product search and filtering.
+- Allow users to add new products.
+- Upload product images.
+- Enter product name and description.
+- Select a product category.
+- Enter the product price.
+- Select the product condition.
+- Allow users to edit and delete their own listings.
+- Provide product search and filtering.
 
 ### 4. Buy, Sell and Payment
 
--   Allow users to buy used products.
--   Allow users to sell unwanted products.
--   Display product prices and details.
--   Add products to a shopping cart.
--   Calculate the total amount.
--   Provide payment options.
--   Display payment confirmation after a successful payment.
+- Allow users to buy used products.
+- Allow users to sell unwanted products.
+- Display product prices and details.
+- Add products to a shopping cart.
+- Calculate the total amount.
+- Provide payment options.
+- Display payment confirmation after a successful payment.
 
 ### 5. Request Management
 
--   View sent and received purchase requests.
--   Manage purchase requests.
--   Accept or reject requests.
--   Track request status.
--   View purchase history.
+- View sent and received purchase requests.
+- Manage purchase requests.
+- Accept or reject requests.
+- Track request status.
+- View purchase history.
 
 ## Product Categories
 
--   Electronics
--   Books
--   Clothes
--   Furniture
--   Home Appliances
--   Toys
--   Sports Equipment
+- Electronics
+- Books
+- Clothes
+- Furniture
+- Home Appliances
+- Toys
+- Sports Equipment
 
 ## Technology Stack
 
-  Technology                 Purpose
-  -------------------------- --------------------------------------
-  React.js                   Frontend development
-  HTML, CSS and JavaScript   Structure, styling and functionality
-  Node.js                    Backend runtime
-  Express.js                 Backend API development
-  MongoDB                    Database
-  Cloudinary                 Product image storage (if used)
-  Git and GitHub             Version control and collaboration
+Technology Purpose
+
+---
+
+React.js Frontend development
+HTML, CSS and JavaScript Structure, styling and functionality
+Node.js Backend runtime
+Express.js Backend API development
+MongoDB Database
+Cloudinary Product image storage (if used)
+Git and GitHub Version control and collaboration
 
 ## Database Collections
 
@@ -113,7 +115,7 @@ React.js, and Node.js.
 
 ## Project Structure
 
-``` text
+```text
 circular-economy-marketplace/
 ├── frontend/
 │   └── src/
@@ -132,28 +134,28 @@ circular-economy-marketplace/
 └── .gitignore
 ```
 
-*This is a suggested structure. Update it to match the folders and files
-in the actual repository.*
+_This is a suggested structure. Update it to match the folders and files
+in the actual repository._
 
 ## Installation and Setup
 
 ### Prerequisites
 
--   Node.js and npm
--   MongoDB
--   Git
--   Visual Studio Code or another code editor
+- Node.js and npm
+- MongoDB
+- Git
+- Visual Studio Code or another code editor
 
 ### 1. Clone the Repository
 
-``` bash
+```bash
 git clone <your-repository-url>
 cd circular-economy-marketplace
 ```
 
 ### 2. Set Up the Backend
 
-``` bash
+```bash
 cd backend
 npm install
 ```
@@ -164,7 +166,7 @@ application port.
 
 Example:
 
-``` env
+```env
 PORT=5000
 MONGODB_URI=your_mongodb_connection_string
 ```
@@ -172,7 +174,7 @@ MONGODB_URI=your_mongodb_connection_string
 Start the backend using the script configured in `package.json`. For
 example:
 
-``` bash
+```bash
 npm start
 ```
 
@@ -180,7 +182,7 @@ npm start
 
 Open a new terminal:
 
-``` bash
+```bash
 cd frontend
 npm install
 npm run dev
@@ -190,11 +192,11 @@ Open the local URL displayed in the terminal to view the application.
 
 ## Future Enhancements
 
--   Location-based product search.
--   Product recommendations.
--   Reward points for users.
--   Product condition detection.
--   Environmental impact tracking.
+- Location-based product search.
+- Product recommendations.
+- Reward points for users.
+- Product condition detection.
+- Environmental impact tracking.
 
 ## Expected Outcome
 
@@ -209,8 +211,10 @@ for extending the useful life of products. By connecting buyers and
 sellers, it encourages responsible consumption and supports
 environmental sustainability.
 
-------------------------------------------------------------------------
+---
 
 **Project Type:** Full-Stack Web Application\
 **Domain:** E-Commerce and Sustainability\
 **Technology:** MERN Stack
+
+---

@@ -24,7 +24,7 @@ React.js, and Node.js.
 ## Main Modules
 
 ### 1. Home Page
-
+chnages
 -   Display the project introduction.
 -   Show available products.
 -   Display product categories.

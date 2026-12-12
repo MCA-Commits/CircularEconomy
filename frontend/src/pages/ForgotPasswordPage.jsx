@@ -46,6 +46,7 @@ export function ForgotPasswordPage() {
             setError("");
             setMessage("");
           }}
+          onBlur={() => setError(validateEmail(email))}
           error={error}
         />
         <button className="auth-submit" type="submit">

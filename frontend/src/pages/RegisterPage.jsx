@@ -1,7 +1,10 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../auth/AuthContext.jsx";
-import { validateRegistration } from "../auth/validation.js";
+import {
+  validateRegistration,
+  validateRegistrationField,
+} from "../auth/validation.js";
 import { AuthLayout } from "../components/AuthLayout.jsx";
 import { PasswordField } from "../components/PasswordField.jsx";
 import { TextField } from "../components/TextField.jsx";
@@ -29,6 +32,11 @@ export function RegisterPage() {
       setErrors((current) => ({ ...current, [field]: "" }));
       setFormError("");
     };
+  }
+
+  function validateField(field) {
+    const error = validateRegistrationField(field, values);
+    setErrors((current) => ({ ...current, [field]: error }));
   }
 
   async function handleSubmit(event) {
@@ -77,6 +85,7 @@ export function RegisterPage() {
           placeholder="Your name"
           value={values.name}
           onChange={update("name")}
+          onBlur={() => validateField("name")}
           error={errors.name}
         />
         <TextField
@@ -87,6 +96,7 @@ export function RegisterPage() {
           placeholder="you@example.com"
           value={values.email}
           onChange={update("email")}
+          onBlur={() => validateField("email")}
           error={errors.email}
         />
         <TextField
@@ -98,6 +108,7 @@ export function RegisterPage() {
           placeholder="+1 (555) 000-0000"
           value={values.phone}
           onChange={update("phone")}
+          onBlur={() => validateField("phone")}
           error={errors.phone}
         />
         <PasswordField
@@ -105,6 +116,7 @@ export function RegisterPage() {
           label="Password"
           value={values.password}
           onChange={update("password")}
+          onBlur={() => validateField("password")}
           autoComplete="new-password"
           error={errors.password}
         />
@@ -113,6 +125,7 @@ export function RegisterPage() {
           label="Confirm password"
           value={values.confirmPassword}
           onChange={update("confirmPassword")}
+          onBlur={() => validateField("confirmPassword")}
           autoComplete="new-password"
           error={errors.confirmPassword}
         />

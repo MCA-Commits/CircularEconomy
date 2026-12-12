@@ -8,6 +8,7 @@ export function TextField({
   placeholder,
   error,
   inputMode,
+  onBlur,
 }) {
   return (
     <div className="form-field">
@@ -18,6 +19,7 @@ export function TextField({
         type={type}
         value={value}
         onChange={onChange}
+        onBlur={onBlur}
         autoComplete={autoComplete}
         placeholder={placeholder}
         inputMode={inputMode}
@@ -26,7 +28,7 @@ export function TextField({
         required
       />
       {error && (
-        <span className="field-error" id={`${id}-error`}>
+        <span className="field-error" id={`${id}-error`} aria-live="polite">
           {error}
         </span>
       )}

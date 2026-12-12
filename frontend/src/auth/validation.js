@@ -18,31 +18,42 @@ export function validatePassword(password) {
   return "";
 }
 
+function validateName(name) {
+  const value = name.trim();
+  return value.length < 2 || value.length > 80
+    ? "Name must be between 2 and 80 characters."
+    : "";
+}
+
+function validatePhone(phone) {
+  const value = phone.trim();
+  const digits = value.replace(/\D/g, "");
+  if (!PHONE_PATTERN.test(value) || digits.length < 7 || digits.length > 15) {
+    return "Enter a valid phone number.";
+  }
+  return "";
+}
+
+export function validateRegistrationField(field, values) {
+  if (field === "name") return validateName(values.name);
+  if (field === "email") return validateEmail(values.email);
+  if (field === "phone") return validatePhone(values.phone);
+  if (field === "password") return validatePassword(values.password);
+  if (field === "confirmPassword") {
+    if (!values.confirmPassword) return "Confirm your password.";
+    if (values.confirmPassword !== values.password) return "Passwords do not match.";
+  }
+  return "";
+}
+
 export function validateRegistration(values) {
   const errors = {};
-  const name = values.name.trim();
-  const phone = values.phone.trim();
-  const digits = phone.replace(/\D/g, "");
-  const emailError = validateEmail(values.email);
-  const passwordError = validatePassword(values.password);
+  const fields = ["name", "email", "phone", "password", "confirmPassword"];
 
-  if (name.length < 2 || name.length > 80) {
-    errors.name = "Name must be between 2 and 80 characters.";
-  }
-  if (emailError) errors.email = emailError;
-  if (
-    !PHONE_PATTERN.test(phone) ||
-    digits.length < 7 ||
-    digits.length > 15
-  ) {
-    errors.phone = "Enter a valid phone number.";
-  }
-  if (passwordError) errors.password = passwordError;
-  if (!values.confirmPassword) {
-    errors.confirmPassword = "Confirm your password.";
-  } else if (values.confirmPassword !== values.password) {
-    errors.confirmPassword = "Passwords do not match.";
-  }
+  fields.forEach((field) => {
+    const error = validateRegistrationField(field, values);
+    if (error) errors[field] = error;
+  });
 
   return errors;
 }

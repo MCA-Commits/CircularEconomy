@@ -8,6 +8,7 @@ export function PasswordField({
   autoComplete,
   error,
   labelAction,
+  onBlur,
 }) {
   const [visible, setVisible] = useState(false);
 
@@ -24,6 +25,7 @@ export function PasswordField({
           type={visible ? "text" : "password"}
           value={value}
           onChange={onChange}
+          onBlur={onBlur}
           autoComplete={autoComplete}
           aria-invalid={Boolean(error)}
           aria-describedby={error ? `${id}-error` : undefined}
@@ -39,7 +41,7 @@ export function PasswordField({
         </button>
       </div>
       {error && (
-        <span className="field-error" id={`${id}-error`}>
+        <span className="field-error" id={`${id}-error`} aria-live="polite">
           {error}
         </span>
       )}

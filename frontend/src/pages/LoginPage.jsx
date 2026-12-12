@@ -24,6 +24,14 @@ export function LoginPage() {
     };
   }
 
+  function validateField(field) {
+    const error =
+      field === "email"
+        ? validateEmail(values.email)
+        : validatePassword(values.password);
+    setErrors((current) => ({ ...current, [field]: error }));
+  }
+
   async function handleSubmit(event) {
     event.preventDefault();
     const nextErrors = {};
@@ -78,6 +86,7 @@ export function LoginPage() {
           placeholder="you@example.com"
           value={values.email}
           onChange={update("email")}
+          onBlur={() => validateField("email")}
           error={errors.email}
         />
         <PasswordField
@@ -85,6 +94,7 @@ export function LoginPage() {
           label="Password"
           value={values.password}
           onChange={update("password")}
+          onBlur={() => validateField("password")}
           autoComplete="current-password"
           error={errors.password}
           labelAction={<Link to="/forgot-password">Forgot password?</Link>}

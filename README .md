@@ -24,7 +24,6 @@ React.js, and Node.js.
 ## Main Modules
 
 ### 1. Home Page
-changes
 -   Display the project introduction.
 -   Show available products.
 -   Display product categories.
@@ -99,7 +98,7 @@ changes
 3.  **Requests** -- Stores purchase requests and their statuses.
 4.  **Transactions** -- Stores completed purchase and payment details.
 
-Project Workflow
+## Project Workflow
 
 1.  A user registers or logs in.
 2.  The user views available products on the Home Page.

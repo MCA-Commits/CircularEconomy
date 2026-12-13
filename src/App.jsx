@@ -3,7 +3,6 @@ import { Navigate, Route, Routes } from 'react-router-dom';
 import Navbar from './components/Navbar.jsx';
 import Buy from './pages/Buy.jsx';
 import Cart from './pages/Cart.jsx';
-import Payment from './pages/Payment.jsx';
 
 function Placeholder({ title }) {
   return (
@@ -49,7 +48,6 @@ export default function App() {
         <Route path="/" element={<Navigate to="/buy" replace />} />
         <Route path="/buy" element={<Buy />} />
         <Route path="/cart" element={<Cart />} />
-        <Route path="/payment" element={<Payment />} />
         <Route path="/login" element={<Placeholder title="Login" />} />
         <Route path="/add-product" element={<Placeholder title="Add Product" />} />
         <Route path="*" element={<Navigate to="/buy" replace />} />

@@ -5,6 +5,7 @@ import { ForgotPasswordPage } from "./pages/ForgotPasswordPage.jsx";
 import { HomePage } from "./pages/HomePage.jsx";
 import { LoginPage } from "./pages/LoginPage.jsx";
 import { RegisterPage } from "./pages/RegisterPage.jsx";
+import Payment from "./payment/pages/Payment.jsx";
 import "./styles/site.css";
 
 function Brand() {
@@ -111,6 +112,7 @@ function AppFrame() {
         <Route path="/login" element={<LoginPage />} />
         <Route path="/register" element={<RegisterPage />} />
         <Route path="/forgot-password" element={<ForgotPasswordPage />} />
+        <Route path="/payment" element={<Payment />} /> 
         <Route path="*" element={<NotFound />} />
       </Routes>
     </div>

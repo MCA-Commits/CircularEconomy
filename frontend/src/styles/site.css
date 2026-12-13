@@ -966,6 +966,10 @@
     font-size: 9px;
   }
 
+  .listing-grid {
+    grid-template-columns: 1fr;
+  }
+
   .listing-location {
     max-width: 110px;
     text-align: right;
@@ -973,15 +977,15 @@
   }
 
   .listing-art {
-    height: 135px;
+    height: 185px;
   }
 
   .listing-emoji {
-    font-size: 63px;
+    font-size: 76px;
   }
 
   .listing-details h3 {
-    font-size: 11px;
+    font-size: 13px;
   }
 
   .how-steps {

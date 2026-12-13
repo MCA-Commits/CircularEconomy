@@ -106,3 +106,60 @@ h1 em{font-style:normal;color:#80a85d}
 .secondary-button{border:1px solid #dce6d9;background:white;color:#456b4c;border-radius:8px;padding:11px 16px;font-size:11px;font-weight:700;display:inline-flex;align-items:center;gap:7px}
 @media(max-width:800px){.page-wrap{padding:30px 18px}.checkout-layout{grid-template-columns:1fr}.checkout-side{position:static;display:flex;flex-direction:column}.summary-card{order:0}.pay-button{order:1}.failure-button{order:2}.terms-copy{order:3}.welcome-row{align-items:flex-start}.checkout-progress{transform:scale(.85);transform-origin:right top;margin-top:15px}}
 @media(max-width:520px){.topbar{height:66px;padding:0 17px}.topbar-right{gap:9px;font-size:10px}.topbar-divider,.help-link{display:none}.page-wrap{padding:23px 13px}.welcome-row{display:block}.checkout-progress{width:145px;margin:20px 0 0 auto}.breadcrumb{margin-bottom:19px}h1{font-size:29px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.panel,.summary-card{padding:18px}.section-heading h2,.summary-heading h2{font-size:15px}.footer{gap:10px;align-items:flex-start;line-height:1.5}.confirmation-wrap{margin:25px auto}.confirmation-card{padding:29px 19px}.confirmation-card h1{font-size:24px}}
+
+
+/* Custom CircularPay Theme */
+
+:root {
+  font-family: "Poppins", sans-serif;
+  background: #f5f2ff;
+  color: #30234a;
+}
+
+body {
+  background: #f5f2ff;
+}
+
+.topbar {
+  background: #ffffff;
+}
+
+.brand {
+  color: #6336a5;
+}
+
+.brand-mark {
+  background: #eee5ff;
+  color: #7545bd;
+}
+
+h1 em {
+  color: #8958d6;
+}
+
+.step-number {
+  background: #eee5ff;
+  color: #7545bd;
+}
+
+.payment-option.selected {
+  border-color: #8958d6;
+  background: #faf7ff;
+}
+
+.pay-button {
+  background: #7545bd;
+}
+
+.pay-button:hover {
+  background: #6336a5;
+}
+
+.impact-note {
+  background: #f1eaff;
+}
+
+.success-mark {
+  background: #eee5ff;
+  color: #7545bd;
+}

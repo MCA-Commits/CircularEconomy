@@ -12,7 +12,7 @@ function BagIcon() {
   );
 }
 
-export default function Navbar() {
+export default function Navbar({ theme, onToggleTheme }) {
   const { itemCount } = useCart();
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -43,6 +43,16 @@ export default function Navbar() {
           <NavLink to="/buy" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>Buy</NavLink>
           <NavLink to="/login" onClick={closeMenu}>Login</NavLink>
           <NavLink to="/add-product" onClick={closeMenu}>Add Product</NavLink>
+          <button
+            className="theme-toggle"
+            type="button"
+            onClick={onToggleTheme}
+            aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`}
+            aria-pressed={theme === 'dark'}
+          >
+            <span aria-hidden="true">{theme === 'dark' ? '☀' : '☾'}</span>
+            {theme === 'dark' ? 'Light mode' : 'Dark mode'}
+          </button>
           <NavLink className="cart-link" to="/cart" onClick={closeMenu} aria-label={`Cart, ${itemCount} items`}>
             <BagIcon />
             <span className="cart-label">Cart</span>

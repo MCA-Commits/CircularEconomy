@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react';
 import { Navigate, Route, Routes } from 'react-router-dom';
 import Navbar from './components/Navbar.jsx';
 import Buy from './pages/Buy.jsx';
@@ -14,9 +15,35 @@ function Placeholder({ title }) {
 }
 
 export default function App() {
+  const [theme, setTheme] = useState(() => {
+    try {
+      const savedTheme = window.localStorage.getItem('recircle-theme');
+      const initialTheme = savedTheme === 'dark' ? 'dark' : 'light';
+      document.documentElement.dataset.theme = initialTheme;
+      return initialTheme;
+    } catch (error) {
+      console.error('Unable to read the saved theme.', error);
+      document.documentElement.dataset.theme = 'light';
+      return 'light';
+    }
+  });
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    document.querySelector('meta[name="theme-color"]')?.setAttribute(
+      'content',
+      theme === 'dark' ? '#17231c' : '#f6f7f1',
+    );
+    try {
+      window.localStorage.setItem('recircle-theme', theme);
+    } catch (error) {
+      console.error('Unable to save the selected theme.', error);
+    }
+  }, [theme]);
+
   return (
     <>
-      <Navbar />
+      <Navbar theme={theme} onToggleTheme={() => setTheme((current) => (current === 'dark' ? 'light' : 'dark'))} />
       <Routes>
         <Route path="/" element={<Navigate to="/buy" replace />} />
         <Route path="/buy" element={<Buy />} />

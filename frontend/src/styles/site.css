@@ -2,7 +2,7 @@
   position: relative;
   z-index: 2;
   display: flex;
-  width: min(1240px, calc(100% - 64px));
+  width: min(1320px, calc(100% - 64px));
   height: 84px;
   align-items: center;
   justify-content: space-between;
@@ -109,7 +109,7 @@
 }
 
 .home-page {
-  width: min(1240px, calc(100% - 64px));
+  width: min(1320px, calc(100% - 64px));
   margin: 0 auto;
 }
 

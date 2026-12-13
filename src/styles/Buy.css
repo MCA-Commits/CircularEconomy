@@ -38,6 +38,9 @@ img { display: block; max-width: 100%; }
 .main-nav > a:not(.cart-link)::after { position: absolute; right: 0; bottom: 0; left: 0; height: 2px; content: ''; background: var(--green); transform: scaleX(0); transition: transform .2s ease; }
 .main-nav > a:hover, .main-nav > a.active { color: var(--forest); }
 .main-nav > a.active::after { transform: scaleX(1); }
+.theme-toggle { display: inline-flex; align-items: center; gap: 7px; padding: 8px 10px; border: 1px solid #e3e8df; border-radius: 3px; color: #45634b; background: transparent; font-size: 11px; font-weight: 600; white-space: nowrap; }
+.theme-toggle:hover { background: #f5f7f2; }
+.theme-toggle > span { font-size: 15px; line-height: 1; }
 .cart-link { display: flex; align-items: center; gap: 8px; color: var(--forest); }
 .cart-link svg { width: 19px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.7; }
 .cart-count { display: grid; min-width: 20px; height: 20px; padding: 0 5px; place-items: center; border-radius: 12px; color: #fff; background: var(--green); font-size: 10px; }
@@ -284,6 +287,7 @@ img { display: block; max-width: 100%; }
   .site-header { height: 64px; }
   .brand { font-size: 20px; }
   .menu-toggle { display: flex; width: 38px; height: 38px; flex-direction: column; justify-content: center; gap: 5px; padding: 8px; border: 1px solid #e3e8df; border-radius: 3px; background: #fff; }
+  .theme-toggle { align-self: flex-start; min-height: 40px; margin-top: 6px; }
   .menu-toggle span { display: block; width: 100%; height: 1.5px; background: #45634b; }
   .main-nav { position: absolute; top: 63px; right: 0; left: 0; display: none; height: auto; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 18px 15px; border-bottom: 1px solid #e6eae2; background: #fff; box-shadow: 0 12px 18px rgba(25,49,32,.08); }
   .main-nav.is-open { display: flex; }
@@ -396,4 +400,132 @@ img { display: block; max-width: 100%; }
   .product-actions .button { font-size: 8px; }
   .cart-item { flex-wrap: wrap; }
   .quantity-control { margin-left: auto; }
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --forest: #c1d8c3;
+  --green: #83b88a;
+  --muted-green: #9ab79a;
+  --ink: #e4ebe3;
+  --muted: #a7b3a8;
+  --cream: #202c23;
+  --line: #354339;
+  color: #e4ebe3;
+  background: #121a15;
+}
+html[data-theme="dark"] body { color: #e4ebe3; background: #121a15; }
+html[data-theme="dark"] .site-header { background: rgba(18,26,21,.96); border-bottom-color: #354339; }
+html[data-theme="dark"] .brand > span:last-child > span { color: #a2b3a2; }
+html[data-theme="dark"] .main-nav { color: #b1beb2; }
+html[data-theme="dark"] .theme-toggle { border-color: #435449; color: #d3e2d3; }
+html[data-theme="dark"] .theme-toggle:hover { background: #26352a; }
+html[data-theme="dark"] .button-primary { background: #477a53; }
+html[data-theme="dark"] .button-primary:hover { background: #568c60; }
+html[data-theme="dark"] .hero { background: #1b2920; }
+html[data-theme="dark"] .hero-tag, html[data-theme="dark"] .eyebrow { color: #a3c4a0; }
+html[data-theme="dark"] .hero-content > p,
+html[data-theme="dark"] .hero-trust { color: #b1beb2; }
+html[data-theme="dark"] .hero-search,
+html[data-theme="dark"] .hero-note { color: #26342a; background: #e8eee6; }
+html[data-theme="dark"] .hero-search input { color: #26342a; }
+html[data-theme="dark"] .hero-search input::placeholder { color: #758175; }
+html[data-theme="dark"] .category-tile { border-color: #354339; background: #1b2920; }
+html[data-theme="dark"] .category-1,
+html[data-theme="dark"] .category-2,
+html[data-theme="dark"] .category-3,
+html[data-theme="dark"] .category-4,
+html[data-theme="dark"] .category-5 { background: #202e25; }
+html[data-theme="dark"] .category-title,
+html[data-theme="dark"] .filter-group h4,
+html[data-theme="dark"] .filter-group > label,
+html[data-theme="dark"] .product-card h3,
+html[data-theme="dark"] .recent-info strong,
+html[data-theme="dark"] .benefit-item strong { color: #dce8dc; }
+html[data-theme="dark"] .product-price,
+html[data-theme="dark"] .recent-info b,
+html[data-theme="dark"] .modal-price,
+html[data-theme="dark"] .cart-item-price,
+html[data-theme="dark"] .order-summary .summary-total strong { color: #a9d2a9; }
+html[data-theme="dark"] .category-number,
+html[data-theme="dark"] .category-side-note,
+html[data-theme="dark"] .results-toolbar p,
+html[data-theme="dark"] .sort-control,
+html[data-theme="dark"] .seller-meta,
+html[data-theme="dark"] .recent-info > span,
+html[data-theme="dark"] .text-button { color: #a2c6a5; }
+html[data-theme="dark"] .featured-section,
+html[data-theme="dark"] .placeholder-page { background: #19241d; }
+html[data-theme="dark"] .marketplace-section,
+html[data-theme="dark"] .category-section,
+html[data-theme="dark"] .discovery-section { background: #121a15; }
+html[data-theme="dark"] .filter-sidebar,
+html[data-theme="dark"] .product-card,
+html[data-theme="dark"] .recent-card,
+html[data-theme="dark"] .cart-item,
+html[data-theme="dark"] .order-summary,
+html[data-theme="dark"] .product-modal,
+html[data-theme="dark"] .toast-message { border-color: #354339; background: #1b2920; }
+html[data-theme="dark"] .filter-category { color: #b0bdb1; }
+html[data-theme="dark"] .filter-category span { color: #8d9c8f; }
+html[data-theme="dark"] .price-input-wrap,
+html[data-theme="dark"] .filter-group select,
+html[data-theme="dark"] .sort-control select,
+html[data-theme="dark"] .quantity-control { border-color: #435449; color: #dce8dc; background: #17231c; }
+html[data-theme="dark"] .price-input-wrap input,
+html[data-theme="dark"] .filter-group select,
+html[data-theme="dark"] .sort-control select { color: #dce8dc; }
+html[data-theme="dark"] .button-secondary { border-color: #526a57; color: #d5e5d5; background: #25352a; }
+html[data-theme="dark"] .button-secondary:hover { border-color: #78977b; background: #2b3e31; }
+html[data-theme="dark"] .product-image-wrap,
+html[data-theme="dark"] .recent-image { background: #25342a; }
+html[data-theme="dark"] .condition-pill,
+html[data-theme="dark"] .wishlist-button,
+html[data-theme="dark"] .recent-image > span { border-color: rgba(26,39,30,.7); color: #2b4431; background: rgba(232,238,230,.96); }
+html[data-theme="dark"] .seller-meta { border-top-color: #354339; }
+html[data-theme="dark"] .seller-avatar { color: #d1e2d0; background: #304332; }
+html[data-theme="dark"] .product-location svg { stroke: #a0b4a1; }
+html[data-theme="dark"] .no-results { border-color: #435449; }
+html[data-theme="dark"] .no-results p,
+html[data-theme="dark"] .filter-eco-note p,
+html[data-theme="dark"] .benefit-intro > p,
+html[data-theme="dark"] .benefit-item p,
+html[data-theme="dark"] .modal-description,
+html[data-theme="dark"] .detail-row,
+html[data-theme="dark"] .placeholder-page p { color: #aab8ac; }
+html[data-theme="dark"] .discovery-panel { background: #234a35; }
+html[data-theme="dark"] .benefits-section { background: #1a261e; }
+html[data-theme="dark"] .benefit-item { border-left-color: #3a4b3d; }
+html[data-theme="dark"] .benefit-icon { border-color: #526b55; color: #aac5a6; }
+html[data-theme="dark"] .modal-close { color: #dce8dc; background: #26362a; }
+html[data-theme="dark"] .modal-image { background: #25342a; }
+html[data-theme="dark"] .detail-row { border-bottom-color: #354339; }
+html[data-theme="dark"] .detail-row strong,
+html[data-theme="dark"] .order-summary h2,
+html[data-theme="dark"] .cart-item-info h2 { color: #dce8dc; }
+html[data-theme="dark"] .toast-message { color: #dce8dc; }
+html[data-theme="dark"] .cart-page { background: #121a15; }
+html[data-theme="dark"] .page-heading { border-bottom-color: #354339; }
+html[data-theme="dark"] .cart-total-count,
+html[data-theme="dark"] .order-summary > div { color: #aab8ac; }
+html[data-theme="dark"] .empty-icon,
+html[data-theme="dark"] .seller-avatar { background: #304332; }
+html[data-theme="dark"] .empty-cart h2,
+html[data-theme="dark"] .order-summary > div strong,
+html[data-theme="dark"] .order-summary .summary-total { color: #dce8dc; }
+html[data-theme="dark"] .order-summary .summary-total strong { color: #a9d2a9; }
+html[data-theme="dark"] .empty-cart p,
+html[data-theme="dark"] .order-summary p { color: #aab8ac; }
+html[data-theme="dark"] .cart-item,
+html[data-theme="dark"] .order-summary { border-color: #354339; }
+html[data-theme="dark"] .quantity-control button,
+html[data-theme="dark"] .quantity-control span { color: #d3e2d3; }
+html[data-theme="dark"] .quantity-control button:disabled { color: #738175; }
+html[data-theme="dark"] .order-summary .summary-total { border-top-color: #354339; }
+html[data-theme="dark"] .continue-shopping { color: #a2c6a5; }
+html[data-theme="dark"] .order-summary .free-delivery { color: #a9d2a9; }
+html[data-theme="dark"] .menu-toggle { border-color: #435449; background: #1b2920; }
+html[data-theme="dark"] .menu-toggle span { background: #c1d8c3; }
+@media (max-width: 700px) {
+  html[data-theme="dark"] .main-nav { border-bottom-color: #354339; background: #17231c; }
 }
